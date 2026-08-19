@@ -1,84 +1,308 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Patricia | Cloud & Software Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Patricia Ebwok Anam — Computer Science student portfolio focused on software engineering, cloud computing and AI." />
+  <meta name="theme-color" content="#08111f" />
+  <title>Patricia Ebwok Anam | Software & Cloud Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <header>
-        <h1>Hi, I'm Patricia 👋</h1>
-        <p>Computer Science Student | Software Engineering | Cloud Computing | AI</p>
-    </header>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Back to top">PA.</a>
 
-    <main>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
 
-        <section>
-            <h2>👩‍💻 About Me</h2>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#journey">Cloud Journey</a>
+        <a class="nav-cta" href="https://github.com/Patricia614" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </nav>
+  </header>
 
+  <main id="main">
+    <section class="hero section" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Computer Science • Software • Cloud • AI</p>
+          <h1>Hi, I’m <span>Patricia.</span><br>I build, learn and lead in tech.</h1>
+
+          <p class="hero-text">
+            Computer Science student at the University of Kent developing practical skills in
+            software engineering, Microsoft Azure and artificial intelligence.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View my projects</a>
+            <a class="btn btn-secondary" href="https://github.com/Patricia614" target="_blank" rel="noopener noreferrer">Visit GitHub ↗</a>
+          </div>
+
+          <div class="hero-facts" aria-label="Portfolio highlights">
+            <div>
+              <strong>3</strong>
+              <span>Featured projects</span>
+            </div>
+            <div>
+              <strong>Azure</strong>
+              <span>Cloud deployment</span>
+            </div>
+            <div>
+              <strong>VP</strong>
+              <span>Women in STEM</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Current focus">
+          <div class="status-row">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Currently building</span>
+          </div>
+
+          <h2>Cloud-first technical portfolio</h2>
+          <p>
+            This website is version-controlled on GitHub and deployed to Microsoft Azure
+            using GitHub Actions and Azure Static Web Apps.
+          </p>
+
+          <div class="mini-stack">
+            <span>GitHub</span>
+            <span>GitHub Actions</span>
+            <span>Azure Static Web Apps</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container two-column">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About me</p>
+          <h2>Building a strong foundation in software and cloud.</h2>
+        </div>
+
+        <div class="about-copy reveal">
+          <p>
+            I’m a Computer Science student at the University of Kent with interests in software
+            engineering, cloud computing and artificial intelligence. I enjoy turning concepts
+            from my degree into practical projects that I can explain, improve and deploy.
+          </p>
+          <p>
+            Alongside my technical development, I serve as Vice President of Women in STEM at my
+            university, contributing to initiatives that support participation, growth and community in STEM.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Technical toolkit</p>
+          <h2>Skills I’m developing through coursework and projects.</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3>Programming</h3>
+            <div class="tag-list">
+              <span>Java</span>
+              <span>Python</span>
+              <span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Web</h3>
+            <div class="tag-list">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Responsive Design</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Cloud & DevOps</h3>
+            <div class="tag-list">
+              <span>Microsoft Azure</span>
+              <span>Azure Static Web Apps</span>
+              <span>GitHub Actions</span>
+              <span>Git</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Interests</h3>
+            <div class="tag-list">
+              <span>Software Engineering</span>
+              <span>Cloud Computing</span>
+              <span>Artificial Intelligence</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2>Projects that show how I apply what I learn.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured reveal">
+            <div class="project-topline">
+              <span class="project-number">01</span>
+              <span class="project-badge">Cloud</span>
+            </div>
+
+            <h3>Azure Cloud Portfolio</h3>
             <p>
-                I'm a Computer Science student at the University of Kent
-                interested in software engineering, cloud computing and
-                artificial intelligence.
+              A responsive developer portfolio hosted on Microsoft Azure, using GitHub for
+              version control and GitHub Actions for automated deployment to Azure Static Web Apps.
             </p>
-        </section>
 
-        <section>
-            <h2>🚀 Projects</h2>
+            <ul class="project-points">
+              <li>Azure Static Web Apps hosting</li>
+              <li>CI/CD deployment with GitHub Actions</li>
+              <li>Responsive HTML, CSS and JavaScript</li>
+            </ul>
+
+            <div class="project-links">
+              <a href="https://github.com/Patricia614/Azure-Cloud-Portfolio" target="_blank" rel="noopener noreferrer">Source code ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-topline">
+              <span class="project-number">02</span>
+              <span class="project-badge">Java</span>
+            </div>
 
             <h3>Cab Company Management System</h3>
             <p>
-                A Java project exploring object-oriented programming
-                and software development concepts.
+              A Java project developed during my Computer Science studies, focused on
+              object-oriented software structure, booking and vehicle data, and file-based data handling.
             </p>
 
-            <br>
+            <div class="project-links">
+              <a href="https://github.com/Patricia614/Cab-Company-Project" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-topline">
+              <span class="project-number">03</span>
+              <span class="project-badge">Web</span>
+            </div>
 
             <h3>Matching Pairs Card Game</h3>
             <p>
-                An interactive browser-based card game built using
-                HTML, CSS and JavaScript.
+              An interactive browser-based card game built with HTML, CSS and JavaScript
+              to practise front-end structure, styling and client-side interactivity.
             </p>
-        </section>
 
-        <section>
-            <h2>☁️ Cloud Journey</h2>
+            <div class="project-links">
+              <a href="https://github.com/Patricia614/Matching-Pairs-Card-Game" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-            <p>
-                I'm currently developing my knowledge of Microsoft Azure
-                and cloud computing through hands-on projects and
-                Microsoft Azure Fundamentals.
-            </p>
-        </section>
+    <section class="section section-alt" id="leadership">
+      <div class="container two-column">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Leadership</p>
+          <h2>Technology is also about people and impact.</h2>
+        </div>
 
-        <section>
-            <h2>🛠️ Skills</h2>
+        <article class="leadership-card reveal">
+          <p class="role-label">Vice President</p>
+          <h3>Women in STEM — University of Kent</h3>
+          <p>
+            Supporting initiatives that encourage women in STEM, strengthen student community
+            and create opportunities for participation and professional growth.
+          </p>
+        </article>
+      </div>
+    </section>
 
-            <p>
-                Java • Python • JavaScript • HTML • CSS • Git • GitHub • Microsoft Azure
-            </p>
-        </section>
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Cloud journey</p>
+          <h2>Turning Azure fundamentals into practical evidence.</h2>
+        </div>
 
-        <section>
-            <h2>🌟 Leadership</h2>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div>
+              <p class="timeline-date">Current</p>
+              <h3>Microsoft Azure Fundamentals (AZ-900)</h3>
+              <p>Preparing for the AZ-900 exam while reinforcing cloud concepts through hands-on Azure work.</p>
+            </div>
+          </article>
 
-            <p>
-                Vice President of Women in STEM at the University of Kent,
-                contributing to initiatives that support and encourage
-                women pursuing STEM careers.
-            </p>
-        </section>
+          <article class="timeline-item reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div>
+              <p class="timeline-date">Completed milestone</p>
+              <h3>Azure Static Web Apps deployment</h3>
+              <p>Deployed this portfolio using Azure Static Web Apps with an automated GitHub Actions workflow.</p>
+            </div>
+          </article>
 
-    </main>
+          <article class="timeline-item reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div>
+              <p class="timeline-date">Next</p>
+              <h3>Cloud + AI project</h3>
+              <p>Planning a more advanced project combining software engineering, Azure and AI.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <footer>
-        <p>Built by Patricia • Deployed with Microsoft Azure ☁️</p>
-    </footer>
+    <section class="section contact-section" id="contact">
+      <div class="container contact-card reveal">
+        <div>
+          <p class="eyebrow">Let’s connect</p>
+          <h2>Interested in software, cloud and meaningful technical work.</h2>
+          <p>
+            I’m building my experience through projects, leadership and continuous learning.
+            Explore my code and progress on GitHub.
+          </p>
+        </div>
+        <a class="btn btn-primary" href="https://github.com/Patricia614" target="_blank" rel="noopener noreferrer">Open GitHub profile ↗</a>
+      </div>
+    </section>
+  </main>
 
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Patricia Ebwok Anam.</p>
+      <p>Built with HTML, CSS & JavaScript • Deployed on Microsoft Azure ☁️</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
-
 </html>
